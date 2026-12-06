@@ -1,1 +1,1 @@
-print(demarage)
+print("Mode rapide")
